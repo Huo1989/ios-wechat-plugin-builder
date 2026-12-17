@@ -1,2 +1,21 @@
-# ios-wechat-plugin-builder
-用于编译 iOS 微信插件的项目
+# iOS 微信插件编译项目
+
+用于存放和编译 iOS 微信插件相关代码。
+
+## 目录规划（待补充）
+
+- `Sources/`：插件源码
+- `Makefile`、`control`：Theos 构建配置（如使用 Theos）
+
+## 构建
+
+根据实际工具链补充构建命令，例如使用 Theos 时：
+
+```bash
+make clean
+make package
+```
+
+## 说明
+
+本仓库为私有仓库。使用时请遵守相关法律法规及平台条款。
